@@ -1,0 +1,6 @@
+# Root-level only — bess-mobile/ and bess-simulator/ each have their own
+# .gitignore for build artifacts (node_modules, .venv, dist, __pycache__, etc).
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
